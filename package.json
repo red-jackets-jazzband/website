@@ -28,7 +28,7 @@
     "@fortawesome/fontawesome-free": "7.3.1",
     "@playwright/test": "1.65.1",
     "@stylistic/eslint-plugin": "^6.0.1",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "abcjs": "^6.7.2",
     "eslint": "^10.15.0",
     "eslint-plugin-promise": "^7.3.0",
