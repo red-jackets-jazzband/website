@@ -28,6 +28,7 @@ Buddy Bolden's Blues,buddy_boldens_blues.abc
 Bugle Boy March,bugle_boy_march.abc
 Buona Sera,buona_sera.abc
 By and By,by_and_by.abc
+Calmly,calmly.abc
 Canal Street Blues,canal_street_blues.abc
 Caravan,caravan.abc
 Careless Love,careless_love.abc
