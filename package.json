@@ -28,13 +28,13 @@
     "@fortawesome/fontawesome-free": "7.3.1",
     "@playwright/test": "1.65.1",
     "@stylistic/eslint-plugin": "^6.0.1",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "abcjs": "^6.7.2",
     "eslint": "^10.15.0",
     "eslint-plugin-promise": "^7.3.0",
     "eslint-plugin-regexp": "^3.3.3",
     "eslint-plugin-sonarjs": "^4.2.2",
-    "eslint-plugin-unicorn": "^79.0.0",
+    "eslint-plugin-unicorn": "^80.0.0",
     "globals": "^17.14.0",
     "jscpd": "^5.4.3",
     "jsdom": "^31.0.1",
@@ -42,6 +42,6 @@
     "stylelint-config-recommended": "^19.0.0",
     "subset-font": "2.9.0",
     "typescript": "6.0.3",
-    "typescript-eslint": "^8.72.2"
+    "typescript-eslint": "^8.74.0"
   }
 }

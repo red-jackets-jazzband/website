@@ -20,6 +20,7 @@ Bill Bailey,bill_bailey.abc
 Blue Heaven,my_blue_heaven.abc
 Blue and Lonesome,im_blue_and_lonesome.abc
 Blueberry Hill,blueberry_hill.abc
+Blues scales,blues_scales.abc
 Bogalusa Strut,bogalusa_strut.abc
 Bourbon Street Parade,bourbon_street_parade.abc
 Bucket's gotta hole,buckets_got_a_hole.abc
@@ -40,6 +41,7 @@ Do Lord,do_lord.abc
 Do Watcha Wanna,do_watcha_wanna.abc
 Do you know what it means to miss New Orleans,do_you_know_what_it_means.abc
 Doctor Jazz,doctor_jazz.abc
+Don't Fence Me In,dont_fence_me_in.abc
 Down by the Riverside,down_by_the_riverside.abc
 Down in Honky Tonk Town,honky_tonk_town.abc
 Drop me off in New Orleans,drop_me_off_in_new_orleans.abc
@@ -153,6 +155,7 @@ Short Dressed Gal,short_dressed_gal.abc
 Shine,shine.abc
 Shine on me,shine_on_me.abc
 S'il Vous Plait,sil_vous_plait.abc
+Silent Night,silent_night.abc
 Sing On,sing_on.abc
 Sister Kate,sister_kate.abc
 Skokiaan,skokiaan.abc
