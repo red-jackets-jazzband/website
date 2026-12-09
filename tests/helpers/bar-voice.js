@@ -46,7 +46,7 @@ let realTonal = null;
 export function withRealTonal(fn) {
   const before = globalThis.Tonal;
   if (realTonal === null) {
-    const url = new URL("../../static/script/tonal.4.6.9-min.js", import.meta.url);
+    const url = new URL("../../static/script/tonal.6.19.1-min.js", import.meta.url);
     // The bundle is a classic script defining a global (no module export),
     // and a checked-in vendored file, not outside input.
     // eslint-disable-next-line sonarjs/code-eval
