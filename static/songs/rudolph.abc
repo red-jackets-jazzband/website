@@ -5,14 +5,14 @@ M:4/4
 L:1/8
 Q:"Freely, even 8ths"
 W:| 1 | Verse | freely |
-W:| 2 | Intro | 4-bar vamp, C to G7 |
+W:| 2 | Intro | 4-bar vamp, Bb to F7 |
 W:| 3 | Chorus Bridge Chorus 2x | swing |
 K:Bb
 P:Verse
 GA ||"Eb"B G2 E "Dm"A F2 D |"Cm"G E2 C "Bb"G F3 |"Eb"B G2 E "Dm"A F2 D |
 "Cm"G E2 C "Bb"G F3 |"Gm"D2 D2 D2 D2 | G6 GA |"C7"B2 B2 B A2 G |"F7"F8 ||
 P:Chorus
-|:"Bb"F G2 F D2 B2 | G2 F6 | FGFG F2 B2 |"F7"A8 | E F2 E C2 A2 |
+|:"^Med. Shuffle""Bb"F G2 F D2 B2 | G2 F6 | FGFG F2 B2 |"F7"A8 | E F2 E C2 A2 |
 "F7"G2 F6 |[1 FGFG F2 G2 |"Bb"D8 :|[2 FGFG F2 c2 |"Bb"B8 & x4 "Bb7"x4 ||
 P:Bridge
 "Eb"G2 G2 B2 G2 |"Dm"F2 DF- "G7"F4 |"Cm"E2 G2 "F7"F2 E2 |"Bb"D8 |
