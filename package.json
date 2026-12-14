@@ -37,7 +37,7 @@
     "eslint-plugin-unicorn": "^80.0.0",
     "globals": "^17.15.0",
     "jscpd": "^5.4.3",
-    "jsdom": "^31.0.1",
+    "jsdom": "^31.2.0",
     "stylelint": "^18.2.0",
     "stylelint-config-recommended": "^19.1.0",
     "subset-font": "2.10.0",
