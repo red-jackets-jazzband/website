@@ -143,6 +143,6 @@ test("the demo song and setlist the tour opens exist", () => {
   const songs = read("static/songs/index_of_songs.txt");
   const setlists = read("static/setlists/index_of_setlists.txt");
   assert.ok(songs.includes("bill_bailey.abc"));
-  assert.ok(setlists.includes("setlist_2026.txt"));
-  assert.ok(read("static/setlists/setlist_2026.txt").includes("bill_bailey.abc"));
+  assert.ok(setlists.includes("setlist_2027.txt"));
+  assert.ok(read("static/setlists/setlist_2027.txt").includes("bill_bailey.abc"));
 });
