@@ -140,8 +140,8 @@ test("the Layers panel opens from its tab and draws fingerings and progression b
 
 test("a band setlist opens from a deep link and lists its songs", async ({ page }) => {
   const errors = collectErrors(page);
-  await page.goto(`${SONGS_URL}#sl=setlist_2026`);
-  await expect(page.locator("#setlistTitleText")).toContainText(/2026/);
+  await page.goto(`${SONGS_URL}#sl=setlist_2027`);
+  await expect(page.locator("#setlistTitleText")).toContainText(/2027/);
   await expect(page.locator(SONG_ITEM).first()).toBeVisible();
   expect(errors).toEqual([]);
 });
